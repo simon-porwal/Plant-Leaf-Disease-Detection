@@ -1,0 +1,117 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Training/Testing Data
+archive/
+archive (4)/
+external_images/
+misclassified_samples/
+
+# Backup Files
+*_backup.py
+*_old.py
+*_temp.py
+*.bak
+
+# Model Files (keep only the final model)
+model_phase1.keras
+plant_disease_cnn_model.keras
+
+# Training Results
+*.png
+*.jpg
+*.jpeg
+training_history*.png
+*.csv
+
+# Documentation (optional - keep if needed)
+MODEL_PERFORMANCE_NOTES.md
+TRAINING_GUIDE.md
+EXTERNAL_IMAGE_GUIDE.md
+FINETUNING_GUIDE.md
+PROJECT_SUMMARY.md
+TRAINING_SUCCESS_SUMMARY.md
+
+# Test Scripts
+test_*.py
+quick_test.py
+diagnose_predictions.py
+count_class_images.py
+verify_classes.py
+test_resize_effect.py
+
+# Training Scripts (optional - keep if sharing training process)
+train_model.py
+train_transfer_learning.py
+evaluate_efficientnet.py
+finetune_external_images.py
+
+# Utilities (keep utils.py for disease info)
+# utils.py - KEEP THIS
+
+# JSON Files (optional)
+class_indices_efficientnet.json
+per_class_accuracy.json
+validation_confusion_matrix.csv
+
+# Deployment Files (not needed on GitHub)
+convert_to_huggingface.py
+app_huggingface_backup.py
+app_huggingface_temp.py
+
+# PowerShell Scripts
+start.ps1
+
+# Deployment Documentation
+HUGGINGFACE_DEPLOYMENT_GUIDE.txt
+UPLOAD_FILES_LIST.txt
+DEPLOYMENT_SUMMARY.txt
+DOCKER_DEPLOYMENT_QUICKSTART.txt
+SIMPLE_DEPLOYMENT_GUIDE.txt
+
+# Keep these essential files:
+# - app.py
+# - streamlit_app.py
+# - plant_disease_efficientnet_v2.keras
+# - requirements.txt
+# - Dockerfile
+# - README.md
+# - PROJECT_DOCUMENTATION.txt
+# - .gitattributes

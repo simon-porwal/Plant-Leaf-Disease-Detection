@@ -1,0 +1,18 @@
+# Plant Disease Classification Web Application
+# Backend and Frontend Dependencies
+
+# Core ML/DL Libraries
+tensorflow>=2.13.0
+numpy>=1.24.0
+pillow>=10.0.0
+protobuf==4.25.5
+
+# Backend (Flask)
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Frontend (Streamlit)
+streamlit>=1.25.0
+
+# HTTP Requests
+requests>=2.31.0
